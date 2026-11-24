@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "cityScope": "hongkong",
+  "windowMinutes": 15,
+  "windowInclusive": true,
+  "timeScaleThetaSeconds": 300,
+  "transferPenaltySeconds": 240,
+  "transferCountFactor": 0.55,
+  "walkTimeWeight": 1.6,
+  "crowdingWeight": 1.0,
+  "crowdingExponent": 1.0,
+  "maxPaths": 8,
+  "peakWindows": [
+    { "start": "07:00", "end": "09:30" },
+    { "start": "17:00", "end": "19:30" }
+  ],
+  "virtualTransfers": [
+    {
+      "id": "tst-tste",
+      "from": "尖沙咀",
+      "to": "尖東",
+      "walkSeconds": 360,
+      "walkMeters": 330,
+      "indoor": false,
+      "weatherExposed": true,
+      "defaultBuilt": true,
+      "buildCostCents": 0,
+      "source": "Official MTR out-of-station interchange: separate gates, Octopus journeys within 30 min are one journey (MTR Octopus/QR guide 2021; Early Bird leaflet L1426 06/2026). Walk 5–7 min, ~330 m straight-line check; docs/research/virtual-transfer-passages.md"
+    },
+    {
+      "id": "mongkok-mongkokeast",
+      "from": "旺角",
+      "to": "旺角東",
+      "walkSeconds": 420,
+      "walkMeters": 453,
+      "indoor": false,
+      "weatherExposed": true,
+      "defaultBuilt": false,
+      "buildCostCents": 120000000,
+      "source": "Not an official MTR interchange: separate stations linked by street/footbridge, ~8–10 min walk; no through-fare rule. Buildable game passage, off by default; docs/research/virtual-transfer-passages.md"
+    },
+    {
+      "id": "central-hongkong",
+      "from": "中環",
+      "to": "香港",
+      "walkSeconds": 300,
+      "walkMeters": 372,
+      "indoor": true,
+      "weatherExposed": false,
+      "defaultBuilt": true,
+      "buildCostCents": 0,
+      "source": "Official paid-area subway between Central (ISL/TWL) and Hong Kong (TCL); AEL is a separate fare scheme with a 1-hour free connection. Walk 3–6 min with moving walkways; docs/research/virtual-transfer-passages.md"
+    },
+    {
+      "id": "tsuenwan-tsuenwanwest",
+      "from": "荃灣",
+      "to": "荃灣西",
+      "walkSeconds": 720,
+      "walkMeters": 1002,
+      "indoor": false,
+      "weatherExposed": true,
+      "defaultBuilt": false,
+      "buildCostCents": 250000000,
+      "source": "Not an official MTR interchange: ~1.0–1.5 km street walk, 15–20 min observed; no through-fare rule. Buildable game passage, off by default; docs/research/virtual-transfer-passages.md"
+    }
+  ],
+  "stationPairWalkSeconds": [
+    {
+      "station": "九龍塘",
+      "fromLine": "KTL",
+      "toLine": "EAL",
+      "walkSeconds": 210,
+      "source": "Kowloon Tong KTL/EAL interchange, 3–4 min including stairs/escalators"
+    },
+    {
+      "station": "欣澳",
+      "fromLine": "TCL",
+      "toLine": "DRL",
+      "walkSeconds": 90,
+      "source": "Sunny Bay cross-platform/adjacent-platform interchange, 1–2 min"
+    },
+    {
+      "station": "金鐘",
+      "fromLine": "ISL",
+      "toLine": "TWL",
+      "walkSeconds": 180,
+      "source": "Admiralty ISL/TWL vertical interchange, 3–4 min"
+    },
+    {
+      "station": "金鐘",
+      "fromLine": "ISL",
+      "toLine": "EAL",
+      "walkSeconds": 240,
+      "source": "Admiralty ISL/EAL deep-level interchange, 4–5 min"
+    },
+    {
+      "station": "金鐘",
+      "fromLine": "TWL",
+      "toLine": "EAL",
+      "walkSeconds": 240,
+      "source": "Admiralty TWL/EAL deep-level interchange, 4–5 min"
+    },
+    {
+      "station": "金鐘",
+      "fromLine": "ISL",
+      "toLine": "SIL",
+      "walkSeconds": 180,
+      "source": "Admiralty ISL/SIL interchange, 3–4 min"
+    },
+    {
+      "station": "中環",
+      "fromLine": "ISL",
+      "toLine": "TWL",
+      "walkSeconds": 120,
+      "source": "Central ISL/TWL cross-platform, 2 min"
+    },
+    {
+      "station": "香港",
+      "fromLine": "TCL",
+      "toLine": "AEL",
+      "walkSeconds": 180,
+      "source": "Hong Kong TCL/AEL shared concourse, 3 min"
+    },
+    {
+      "station": "九龍",
+      "fromLine": "TCL",
+      "toLine": "AEL",
+      "walkSeconds": 180,
+      "source": "Kowloon TCL/AEL shared concourse, 3 min"
+    },
+    {
+      "station": "青衣",
+      "fromLine": "TCL",
+      "toLine": "AEL",
+      "walkSeconds": 180,
+      "source": "Tsing Yi TCL/AEL shared concourse, 3 min"
+    },
+    {
+      "station": "荔景",
+      "fromLine": "TWL",
+      "toLine": "TCL",
+      "walkSeconds": 180,
+      "source": "Lai King TWL/TCL cross-platform, 3 min"
+    },
+    {
+      "station": "南昌",
+      "fromLine": "TCL",
+      "toLine": "TML",
+      "walkSeconds": 180,
+      "source": "Nam Cheong TCL/TML vertical interchange, 3 min"
+    },
+    {
+      "station": "美孚",
+      "fromLine": "TWL",
+      "toLine": "TML",
+      "walkSeconds": 210,
+      "source": "Mei Foo TWL/TML interchange, 3–4 min"
+    },
+    {
+      "station": "紅磡",
+      "fromLine": "EAL",
+      "toLine": "TML",
+      "walkSeconds": 240,
+      "source": "Hung Hom EAL/TML interchange, 4–5 min"
+    },
+    {
+      "station": "大圍",
+      "fromLine": "EAL",
+      "toLine": "TML",
+      "walkSeconds": 180,
+      "source": "Tai Wai EAL/TML interchange, 3 min"
+    },
+    {
+      "station": "鑽石山",
+      "fromLine": "KTL",
+      "toLine": "TML",
+      "walkSeconds": 180,
+      "source": "Diamond Hill KTL/TML interchange, 3 min"
+    },
+    {
+      "station": "何文田",
+      "fromLine": "KTL",
+      "toLine": "TML",
+      "walkSeconds": 180,
+      "source": "Ho Man Tin KTL/TML interchange, 3 min"
+    },
+    {
+      "station": "油塘",
+      "fromLine": "KTL",
+      "toLine": "TKL",
+      "walkSeconds": 180,
+      "source": "Yau Tong KTL/TKL interchange, 3 min"
+    },
+    {
+      "station": "調景嶺",
+      "fromLine": "KTL",
+      "toLine": "TKL",
+      "walkSeconds": 120,
+      "source": "Tiu Keng Leng KTL/TKL cross-platform, 2 min"
+    },
+    {
+      "station": "北角",
+      "fromLine": "ISL",
+      "toLine": "TKL",
+      "walkSeconds": 180,
+      "source": "North Point ISL/TKL interchange, 3 min"
+    },
+    {
+      "station": "鰂魚涌",
+      "fromLine": "ISL",
+      "toLine": "TKL",
+      "walkSeconds": 180,
+      "source": "Quarry Bay ISL/TKL interchange, 3 min"
+    },
+    {
+      "station": "太子",
+      "fromLine": "KTL",
+      "toLine": "TWL",
+      "walkSeconds": 120,
+      "source": "Prince Edward KTL/TWL cross-platform, 2 min"
+    },
+    {
+      "station": "旺角",
+      "fromLine": "KTL",
+      "toLine": "TWL",
+      "walkSeconds": 120,
+      "source": "Mong Kok KTL/TWL cross-platform, 2 min"
+    },
+    {
+      "station": "油麻地",
+      "fromLine": "KTL",
+      "toLine": "TWL",
+      "walkSeconds": 120,
+      "source": "Yau Ma Tei KTL/TWL cross-platform, 2 min"
+    }
+  ],
+  "provenance": [
+    "Walking times are rounded assumptions from MTR system maps and published interchange guidance; they are not a pedestrian-network measurement.",
+    "Straight-line distances are measured from the shipped hongkong_metro.json station coordinates and are listed only as a plausibility check.",
+    "15-minute path-choice window follows the common transit-assignment practice of treating near-equal alternatives as plausible; see docs/research/path-choice-transfer-crowding.md.",
+    "Crowding is read only from retained peak-period city metrics (past 30-minute bins); no live same-pass loads are used.",
+    "Transfer passages are built infrastructure, not universal links: defaultBuilt=true only for the two official out-of-station interchanges (尖沙咀↔尖東, 中環↔香港). 旺角↔旺角東 and 荃灣↔荃灣西 stay buildable but off by default; see docs/research/virtual-transfer-passages.md."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "warnAbandonmentRate": 0.2,
+  "criticalAbandonmentRate": 0.4,
+  "warnWaiting": 500,
+  "criticalWaiting": 1500,
+  "unservedMinimum": 50,
+  "demandShiftWarn": 50,
+  "demandShiftCritical": 500,
+  "deniedCritical": 200,
+  "headwayWarnSeconds": 300,
+  "headwayCriticalSeconds": 240,
+  "source": "docs/research/v175-advice-od-commute.md; defaults kept from v1.7.5, now data-driven"
+}

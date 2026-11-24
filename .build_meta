@@ -1,5 +1,5 @@
-commit=47f9ae5
-version=1.7.9.3+20
+commit=c4e4362
+version=1.8.0+23
 scope=public-demo
 base_href=/osm-transit-demo/
-built_at=2026-11-11T07:21:55Z
+built_at=2026-11-24T14:24:33Z

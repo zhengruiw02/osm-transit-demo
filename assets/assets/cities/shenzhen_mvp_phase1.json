@@ -2,29 +2,7 @@
   "schemaVersion": 1,
   "cityId": "shenzhen",
   "scenario": "mvp-phase1",
-  "dataVersion": "v1-2026-11-02",
-  "facilitySetHash": "sha256:e9c01027c2203ebd800b25a9665e703a3efeb4b315c4177f881215a5e1ba44c7",
-  "activeTransitFacilityIds": [
-    13,
-    25,
-    29,
-    53,
-    57,
-    88,
-    105,
-    132,
-    134,
-    139,
-    261,
-    265,
-    268,
-    270,
-    282,
-    288,
-    312,
-    315,
-    333
-  ],
+  "dataVersion": "v4-2026-11-13",
   "lineRefs": [
     1,
     4
@@ -32,11 +10,11 @@
   "data": {
     "manifest": {
       "path": "apps/game/assets/cities/shenzhen_city_data_manifest.json",
-      "sha256": "sha256:0a7af55809b9e6a254244f397aecb4aa35240c465a931bd8a2e9b4ff8c0ea6b0"
+      "sha256": "sha256:211b3522686183f7f2070029df1a9c5f7830318ea76e4e559f9ed083773122a8"
     },
     "demandInputs": {
       "path": "apps/game/assets/cities/shenzhen_demand_inputs.json",
-      "sha256": "sha256:40ae8be1c3e8449c7c9ab1f4856741773fab415a0cafc40267b35054b65579ef"
+      "sha256": "sha256:e81e3eb2a792caafa42870e985dc7f8fe3b6d394e60814d51100097f58bf0461"
     }
   }
 }
